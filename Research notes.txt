@@ -1,0 +1,6 @@
+Roblox VFX research – 30 December 2026
+Inventory.html is the searchable snapshot; Asset-index.csv and Coverage.md describe IDs and scope. The in-place index is ServerStorage.Collected_VFX_Asset_Index. The scan recorded 1,673 numeric IDs and 10,267 property occurrences, including texture, mesh and audio references. It does not cover unread script-source IDs, dynamically generated references or all built-in paths. IDs are not a license or a guarantee of appearance.
+
+Boom 1 layers a growing/fading ring, a short bright glare, longer dark smoke and shrinking velocity-aligned sparks. Roles are inferences from properties, not author intent.
+
+Flipbook study: YorusDevs showed 16 frames in a 4x4 Roblox sheet. Inspect continuity, alpha and edge padding. Reference slash design: stage a bright core, curved silhouette and sparse fragments.
